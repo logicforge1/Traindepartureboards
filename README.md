@@ -1,4 +1,3 @@
-# Traindepartureboards
 # Austrian Train Departure Boards (ÖBB)
 
 This repository contains train departure board data, examples, or tools related to the Austrian Federal Railways (ÖBB).
